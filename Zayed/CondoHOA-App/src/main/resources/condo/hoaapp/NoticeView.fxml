@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="640.0" prefWidth="820.0" style="-fx-background-color: #FDFBF0;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="condo.hoaapp.NoticeController">
+   <children>
+      <VBox layoutX="20.0" layoutY="20.0" prefHeight="600.0" prefWidth="780.0" spacing="8.0">
+         <children>
+            <Label text="Publish Notices &amp; Announcements" textFill="#1E3C1A">
+               <font>
+                  <Font name="Segoe UI Bold" size="22.0" />
+               </font>
+            </Label>
+            <HBox spacing="8.0">
+               <children>
+                  <TextField fx:id="noticeIdField" promptText="Notice ID" prefWidth="120.0" />
+                  <TextField fx:id="titleField" promptText="Title" prefWidth="220.0" />
+                  <TextField fx:id="publishDateField" promptText="Publish Date" prefWidth="140.0" />
+                  <TextField fx:id="audienceField" promptText="Audience (All/Owners/Tenants)" prefWidth="200.0" />
+               </children>
+            </HBox>
+            <Label text="Body:" />
+            <TextArea fx:id="bodyArea" prefHeight="80.0" prefWidth="780.0" />
+            <Button mnemonicParsing="false" onAction="#saveNoticeOnClick" prefHeight="32.0" text="Publish Notice" style="-fx-background-color: #2D5A27; -fx-text-fill: white;" />
+            <Label fx:id="statusLabel" prefHeight="20.0" />
+            <TableView fx:id="noticeTable" prefHeight="320.0" prefWidth="780.0">
+               <columns>
+                  <TableColumn fx:id="colNoticeId" prefWidth="100.0" text="Notice ID" />
+                  <TableColumn fx:id="colTitle" prefWidth="240.0" text="Title" />
+                  <TableColumn fx:id="colDate" prefWidth="140.0" text="Publish Date" />
+                  <TableColumn fx:id="colAudience" prefWidth="280.0" text="Audience" />
+               </columns>
+            </TableView>
+            <Button mnemonicParsing="false" onAction="#backButtonOnClick" prefHeight="36.0" prefWidth="160.0" text="Back to Dashboard" style="-fx-background-color: #555555; -fx-text-fill: white;" />
+         </children>
+      </VBox>
+   </children>
+</AnchorPane>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="520.0" prefWidth="640.0" style="-fx-background-color: #FDFBF0;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="condo.hoaapp.FinancialReportController">
+   <children>
+      <VBox alignment="TOP_CENTER" layoutX="40.0" layoutY="20.0" prefHeight="480.0" prefWidth="560.0" spacing="10.0">
+         <children>
+            <Label text="Financial Report" textFill="#1F4E79">
+               <font>
+                  <Font name="Segoe UI Bold" size="26.0" />
+               </font>
+            </Label>
+            <Label fx:id="periodLabel" textFill="#555555">
+               <font>
+                  <Font name="Segoe UI" size="14.0" />
+               </font>
+            </Label>
+            <Label fx:id="totalIncomeLabel" textFill="#1F4E79">
+               <font>
+                  <Font name="Segoe UI" size="16.0" />
+               </font>
+            </Label>
+            <Label fx:id="totalExpenseLabel" textFill="#8B0000">
+               <font>
+                  <Font name="Segoe UI" size="16.0" />
+               </font>
+            </Label>
+            <Label fx:id="netBalanceLabel" textFill="#1E3C1A">
+               <font>
+                  <Font name="Segoe UI Bold" size="18.0" />
+               </font>
+            </Label>
+            <Label fx:id="transactionCountLabel" textFill="#1F4E79">
+               <font>
+                  <Font name="Segoe UI" size="14.0" />
+               </font>
+            </Label>
+            <Label fx:id="invoiceCountLabel" textFill="#1F4E79">
+               <font>
+                  <Font name="Segoe UI" size="14.0" />
+               </font>
+            </Label>
+            <Label fx:id="budgetCountLabel" textFill="#1F4E79">
+               <font>
+                  <Font name="Segoe UI" size="14.0" />
+               </font>
+            </Label>
+            <Label fx:id="reserveCountLabel" textFill="#1F4E79">
+               <font>
+                  <Font name="Segoe UI" size="14.0" />
+               </font>
+            </Label>
+            <Button mnemonicParsing="false" onAction="#backButtonOnClick" prefHeight="36.0" prefWidth="180.0" text="Back to Dashboard" style="-fx-background-color: #555555; -fx-text-fill: white;" />
+         </children>
+      </VBox>
+   </children>
+</AnchorPane>

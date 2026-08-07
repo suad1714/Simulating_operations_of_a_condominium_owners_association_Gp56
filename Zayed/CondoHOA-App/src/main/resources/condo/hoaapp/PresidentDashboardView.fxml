@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="640.0" prefWidth="720.0" style="-fx-background-color: #FDFBF0;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="condo.hoaapp.PresidentDashboardController">
+   <children>
+      <VBox alignment="TOP_CENTER" layoutX="20.0" layoutY="20.0" prefHeight="600.0" prefWidth="680.0" spacing="12.0">
+         <children>
+            <Label text="President Dashboard" textFill="#1E3C1A">
+               <font>
+                  <Font name="Segoe UI Bold" size="26.0" />
+               </font>
+            </Label>
+            <Label text="Eight governance features for the Condo HOA President">
+               <font>
+                  <Font name="Segoe UI Italic" size="13.0" />
+               </font>
+            </Label>
+            <Button mnemonicParsing="false" onAction="#ownersButtonOnClick" prefHeight="45.0" prefWidth="500.0" style="-fx-background-color: #2D5A27; -fx-text-fill: white; -fx-background-radius: 10;" text="1. Manage Owners" />
+            <Button mnemonicParsing="false" onAction="#meetingsButtonOnClick" prefHeight="45.0" prefWidth="500.0" style="-fx-background-color: #2D5A27; -fx-text-fill: white; -fx-background-radius: 10;" text="2. Schedule Board Meetings" />
+            <Button mnemonicParsing="false" onAction="#minutesButtonOnClick" prefHeight="45.0" prefWidth="500.0" style="-fx-background-color: #2D5A27; -fx-text-fill: white; -fx-background-radius: 10;" text="3. Record Meeting Minutes" />
+            <Button mnemonicParsing="false" onAction="#noticesButtonOnClick" prefHeight="45.0" prefWidth="500.0" style="-fx-background-color: #2D5A27; -fx-text-fill: white; -fx-background-radius: 10;" text="4. Publish Notices / Announcements" />
+            <Button mnemonicParsing="false" onAction="#vendorsButtonOnClick" prefHeight="45.0" prefWidth="500.0" style="-fx-background-color: #2D5A27; -fx-text-fill: white; -fx-background-radius: 10;" text="5. Manage Vendors &amp; Service Contracts" />
+            <Button mnemonicParsing="false" onAction="#expendituresButtonOnClick" prefHeight="45.0" prefWidth="500.0" style="-fx-background-color: #2D5A27; -fx-text-fill: white; -fx-background-radius: 10;" text="6. Approve Major Expenditures" />
+            <Button mnemonicParsing="false" onAction="#violationsButtonOnClick" prefHeight="45.0" prefWidth="500.0" style="-fx-background-color: #2D5A27; -fx-text-fill: white; -fx-background-radius: 10;" text="7. Track Rule Violations" />
+            <Button mnemonicParsing="false" onAction="#reportButtonOnClick" prefHeight="45.0" prefWidth="500.0" style="-fx-background-color: #2D5A27; -fx-text-fill: white; -fx-background-radius: 10;" text="8. Annual Activity Report" />
+            <Button mnemonicParsing="false" onAction="#logoutButtonOnClick" prefHeight="40.0" prefWidth="200.0" style="-fx-background-color: #8B0000; -fx-text-fill: white; -fx-background-radius: 10;" text="Logout">
+               <VBox.margin>
+                  <Insets top="15.0" />
+               </VBox.margin>
+            </Button>
+         </children>
+      </VBox>
+   </children>
+</AnchorPane>

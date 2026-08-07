@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="640.0" prefWidth="900.0" style="-fx-background-color: #FDFBF0;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="condo.hoaapp.ViolationController">
+   <children>
+      <VBox layoutX="20.0" layoutY="20.0" prefHeight="600.0" prefWidth="860.0" spacing="8.0">
+         <children>
+            <Label text="Track Rule Violations" textFill="#1E3C1A">
+               <font>
+                  <Font name="Segoe UI Bold" size="22.0" />
+               </font>
+            </Label>
+            <HBox spacing="6.0">
+               <children>
+                  <TextField fx:id="violationIdField" promptText="Violation ID" prefWidth="100.0" />
+                  <TextField fx:id="unitNumberField" promptText="Unit #" prefWidth="100.0" />
+                  <TextField fx:id="ownerNameField" promptText="Owner Name" prefWidth="180.0" />
+                  <TextField fx:id="ruleBrokenField" promptText="Rule Broken" prefWidth="220.0" />
+               </children>
+            </HBox>
+            <HBox spacing="6.0">
+               <children>
+                  <TextField fx:id="dateField" promptText="Date" prefWidth="140.0" />
+                  <TextField fx:id="statusField" promptText="Status (Open/Closed)" prefWidth="160.0" />
+                  <TextField fx:id="fineField" promptText="Fine" prefWidth="120.0" />
+                  <Button mnemonicParsing="false" onAction="#saveViolationOnClick" prefHeight="32.0" text="Save Violation" style="-fx-background-color: #2D5A27; -fx-text-fill: white;" />
+               </children>
+            </HBox>
+            <Label fx:id="statusLabel" prefHeight="20.0" />
+            <TableView fx:id="violationTable" prefHeight="360.0" prefWidth="860.0">
+               <columns>
+                  <TableColumn fx:id="colViolationId" prefWidth="100.0" text="Violation ID" />
+                  <TableColumn fx:id="colUnit" prefWidth="80.0" text="Unit #" />
+                  <TableColumn fx:id="colOwnerName" prefWidth="170.0" text="Owner" />
+                  <TableColumn fx:id="colRule" prefWidth="220.0" text="Rule Broken" />
+                  <TableColumn fx:id="colDate" prefWidth="100.0" text="Date" />
+                  <TableColumn fx:id="colStatus" prefWidth="100.0" text="Status" />
+                  <TableColumn fx:id="colFine" prefWidth="80.0" text="Fine" />
+               </columns>
+            </TableView>
+            <Button mnemonicParsing="false" onAction="#backButtonOnClick" prefHeight="36.0" prefWidth="160.0" text="Back to Dashboard" style="-fx-background-color: #555555; -fx-text-fill: white;" />
+         </children>
+      </VBox>
+   </children>
+</AnchorPane>

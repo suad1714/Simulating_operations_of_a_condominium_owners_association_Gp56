@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="600.0" prefWidth="860.0" style="-fx-background-color: #FDFBF0;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="condo.hoaapp.BudgetController">
+   <children>
+      <VBox layoutX="20.0" layoutY="20.0" prefHeight="560.0" prefWidth="820.0" spacing="8.0">
+         <children>
+            <Label text="Annual Budget" textFill="#1F4E79">
+               <font>
+                  <Font name="Segoe UI Bold" size="22.0" />
+               </font>
+            </Label>
+            <HBox spacing="6.0">
+               <children>
+                  <TextField fx:id="categoryField" promptText="Category" prefWidth="180.0" />
+                  <TextField fx:id="allocatedField" promptText="Allocated" prefWidth="140.0" />
+                  <TextField fx:id="spentField" promptText="Spent" prefWidth="140.0" />
+                  <TextField fx:id="remainingField" promptText="Remaining" prefWidth="140.0" />
+                  <TextField fx:id="fiscalYearField" promptText="Fiscal Year" prefWidth="100.0" />
+                  <Button mnemonicParsing="false" onAction="#saveBudgetOnClick" prefHeight="32.0" text="Save Budget" style="-fx-background-color: #1F4E79; -fx-text-fill: white;" />
+               </children>
+            </HBox>
+            <Label fx:id="statusLabel" prefHeight="20.0" />
+            <TableView fx:id="budgetTable" prefHeight="360.0" prefWidth="820.0">
+               <columns>
+                  <TableColumn fx:id="colCategory" prefWidth="180.0" text="Category" />
+                  <TableColumn fx:id="colAllocated" prefWidth="140.0" text="Allocated" />
+                  <TableColumn fx:id="colSpent" prefWidth="140.0" text="Spent" />
+                  <TableColumn fx:id="colRemaining" prefWidth="140.0" text="Remaining" />
+                  <TableColumn fx:id="colFiscalYear" prefWidth="100.0" text="Year" />
+               </columns>
+            </TableView>
+            <Button mnemonicParsing="false" onAction="#backButtonOnClick" prefHeight="36.0" prefWidth="160.0" text="Back to Dashboard" style="-fx-background-color: #555555; -fx-text-fill: white;" />
+         </children>
+      </VBox>
+   </children>
+</AnchorPane>
