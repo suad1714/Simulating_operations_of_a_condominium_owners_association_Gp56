@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<?import javafx.scene.text.Font?>
+<AnchorPane prefHeight="660.0" prefWidth="760.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.simulating_operations_of_a_condominium_owners_association_gp56.suad.InventoryDashboardController">
+    <children>
+
+        <Label alignment="CENTER" prefHeight="40.0" prefWidth="760.0" style="-fx-background-color: gold;" text="Condominium Owners Association">
+            <font>
+                <Font name="System Bold" size="18.0"/>
+            </font>
+        </Label>
+
+        <Label alignment="CENTER" layoutX="180.0" layoutY="70.0" prefHeight="35.0" prefWidth="400.0" text="Inventory Manager Dashboard">
+            <font>
+                <Font name="System Bold" size="20.0"/>
+            </font>
+        </Label>
+
+        <Button fx:id="viewInventoryButton" layoutX="240.0" layoutY="150.0" mnemonicParsing="false" onAction="#viewInventoryButtonOnClick" prefHeight="35.0" prefWidth="280.0" text="View Inventory Items"/>
+
+        <Button fx:id="addItemButton" layoutX="240.0" layoutY="195.0" mnemonicParsing="false" onAction="#addItemButtonOnClick" prefHeight="35.0" prefWidth="280.0" text="Add Inventory Item"/>
+
+        <Button fx:id="updateStockButton" layoutX="240.0" layoutY="240.0" mnemonicParsing="false" onAction="#updateStockButtonOnClick" prefHeight="35.0" prefWidth="280.0" text="Update Inventory Stock"/>
+
+        <Button fx:id="searchInventoryButton" layoutX="240.0" layoutY="285.0" mnemonicParsing="false" onAction="#searchInventoryButtonOnClick" prefHeight="35.0" prefWidth="280.0" text="Search Inventory Item"/>
+
+        <Button fx:id="removeItemButton" layoutX="240.0" layoutY="330.0" mnemonicParsing="false" onAction="#removeItemButtonOnClick" prefHeight="35.0" prefWidth="280.0" text="Remove Inventory Item"/>
+
+        <Button fx:id="inventoryReportButton" layoutX="240.0" layoutY="375.0" mnemonicParsing="false" onAction="#inventoryReportButtonOnClick" prefHeight="35.0" prefWidth="280.0" text="Generate Inventory Report"/>
+
+        <Button fx:id="logoutButton" layoutX="315.0" layoutY="470.0" mnemonicParsing="false" onAction="#logoutButtonOnClick" prefHeight="35.0" prefWidth="130.0" text="Logout"/>
+
+    </children>
+</AnchorPane>

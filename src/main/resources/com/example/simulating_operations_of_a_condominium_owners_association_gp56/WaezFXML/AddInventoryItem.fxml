@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<?import javafx.scene.text.Font?>
+<AnchorPane prefHeight="660.0" prefWidth="760.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.simulating_operations_of_a_condominium_owners_association_gp56.suad.AddInventoryItemController">
+    <children>
+
+        <Label alignment="CENTER" prefHeight="40.0" prefWidth="760.0" style="-fx-background-color: gold;" text="Add Inventory Item">
+            <font>
+                <Font name="System Bold" size="18.0"/>
+            </font>
+        </Label>
+
+        <Label layoutX="80.0" layoutY="80.0" prefWidth="150.0" text="Item ID:" />
+        <TextField fx:id="itemIdTextField" layoutX="250.0" layoutY="76.0" prefWidth="220.0" promptText="Enter Item ID"/>
+
+        <Label layoutX="80.0" layoutY="130.0" prefWidth="150.0" text="Item Name:" />
+        <TextField fx:id="itemNameTextField" layoutX="250.0" layoutY="126.0" prefWidth="220.0" promptText="Enter Item Name"/>
+
+        <Label layoutX="80.0" layoutY="180.0" prefWidth="150.0" text="Quantity:" />
+        <TextField fx:id="quantityTextField" layoutX="250.0" layoutY="176.0" prefWidth="220.0" promptText="Enter Quantity"/>
+
+        <Label layoutX="80.0" layoutY="230.0" prefWidth="150.0" text="Category:" />
+        <ComboBox fx:id="categoryComboBox" layoutX="250.0" layoutY="226.0" prefWidth="220.0" promptText="Select Category"/>
+
+        <Label layoutX="80.0" layoutY="280.0" prefWidth="150.0" text="Status:" />
+        <ComboBox fx:id="statusComboBox" layoutX="250.0" layoutY="276.0" prefWidth="220.0" promptText="Available / Out of Stock"/>
+
+        <Button fx:id="saveButton" layoutX="520.0" layoutY="126.0" mnemonicParsing="false" onAction="#saveButtonOnClick" prefWidth="150.0" text="Save"/>
+
+        <Button fx:id="clearButton" layoutX="520.0" layoutY="176.0" mnemonicParsing="false" onAction="#clearButtonOnClick" prefWidth="150.0" text="Clear"/>
+
+        <Button fx:id="backButton" layoutX="520.0" layoutY="226.0" mnemonicParsing="false" onAction="#backButtonOnClick" prefWidth="150.0" text="Back"/>
+
+        <Button fx:id="logoutButton" layoutX="520.0" layoutY="276.0" mnemonicParsing="false" onAction="#logoutButtonOnClick" prefWidth="150.0" text="Logout"/>
+
+    </children>
+</AnchorPane>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<?import javafx.scene.text.Font?>
+<AnchorPane prefHeight="660.0" prefWidth="760.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.simulating_operations_of_a_condominium_owners_association_gp56.suad.ViewSystemLogsController">
+    <children>
+
+        <Label alignment="CENTER" prefHeight="40.0" prefWidth="760.0" style="-fx-background-color: gold;" text="View System Logs">
+            <font>
+                <Font name="System Bold" size="18.0"/>
+            </font>
+        </Label>
+
+        <Label layoutX="80.0" layoutY="80.0" prefWidth="140.0" text="Log Category:" />
+        <ComboBox fx:id="logCategoryComboBox" layoutX="250.0" layoutY="76.0" prefWidth="220.0" promptText="Select Category"/>
+
+        <Button fx:id="loadLogsButton" layoutX="520.0" layoutY="76.0" mnemonicParsing="false" onAction="#loadLogsButtonOnClick" prefWidth="150.0" text="Load Logs"/>
+
+        <Label layoutX="60.0" layoutY="140.0" prefWidth="640.0" style="-fx-background-color:#DDDDDD;" text="System Log List"/>
+
+        <TableView fx:id="systemLogTableView" layoutX="60.0" layoutY="170.0" prefHeight="300.0" prefWidth="640.0">
+            <columns>
+                <TableColumn fx:id="logIdColumn" prefWidth="80.0" text="Log ID"/>
+                <TableColumn fx:id="dateColumn" prefWidth="140.0" text="Date"/>
+                <TableColumn fx:id="userColumn" prefWidth="170.0" text="Username"/>
+                <TableColumn fx:id="activityColumn" prefWidth="250.0" text="Activity"/>
+            </columns>
+        </TableView>
+
+        <Button fx:id="refreshButton" layoutX="180.0" layoutY="520.0" mnemonicParsing="false" onAction="#refreshButtonOnClick" prefWidth="120.0" text="Refresh"/>
+
+        <Button fx:id="clearButton" layoutX="320.0" layoutY="520.0" mnemonicParsing="false" onAction="#clearButtonOnClick" prefWidth="120.0" text="Clear"/>
+
+        <Button fx:id="backButton" layoutX="460.0" layoutY="520.0" mnemonicParsing="false" onAction="#backButtonOnClick" prefWidth="120.0" text="Back"/>
+
+        <Button fx:id="logoutButton" layoutX="320.0" layoutY="585.0" mnemonicParsing="false" onAction="#logoutButtonOnClick" prefWidth="120.0" text="Logout"/>
+
+    </children>
+</AnchorPane>
