@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<?import javafx.scene.text.Font?>
+<AnchorPane prefHeight="660.0" prefWidth="760.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.simulating_operations_of_a_condominium_owners_association_gp56.suad.ViewUserAccountsController">
+    <children>
+
+        <Label alignment="CENTER" prefHeight="40.0" prefWidth="760.0" style="-fx-background-color: gold;" text="View User Accounts">
+            <font>
+                <Font name="System Bold" size="18.0"/>
+            </font>
+        </Label>
+
+        <Label layoutX="60.0" layoutY="70.0" prefWidth="150.0" text="Search User ID:" />
+        <TextField fx:id="userIdTextField" layoutX="220.0" layoutY="66.0" prefWidth="180.0" promptText="Enter User ID" />
+
+        <Button fx:id="searchButton" layoutX="430.0" layoutY="66.0" mnemonicParsing="false" onAction="#searchButtonOnClick" prefWidth="120.0" text="Search"/>
+
+        <Button fx:id="showAllButton" layoutX="570.0" layoutY="66.0" mnemonicParsing="false" onAction="#showAllButtonOnClick" prefWidth="120.0" text="Show All"/>
+
+        <Label layoutX="60.0" layoutY="120.0" prefWidth="640.0" style="-fx-background-color:#DDDDDD;" text="Registered User Accounts"/>
+
+        <TableView fx:id="userTableView" layoutX="60.0" layoutY="150.0" prefHeight="350.0" prefWidth="640.0">
+            <columns>
+                <TableColumn fx:id="userIdColumn" prefWidth="90.0" text="User ID"/>
+                <TableColumn fx:id="nameColumn" prefWidth="170.0" text="Full Name"/>
+                <TableColumn fx:id="usernameColumn" prefWidth="140.0" text="Username"/>
+                <TableColumn fx:id="roleColumn" prefWidth="120.0" text="Role"/>
+                <TableColumn fx:id="statusColumn" prefWidth="120.0" text="Status"/>
+            </columns>
+        </TableView>
+
+        <Button fx:id="refreshButton" layoutX="220.0" layoutY="535.0" mnemonicParsing="false" onAction="#refreshButtonOnClick" prefWidth="120.0" text="Refresh"/>
+
+        <Button fx:id="backButton" layoutX="360.0" layoutY="535.0" mnemonicParsing="false" onAction="#backButtonOnClick" prefWidth="120.0" text="Back"/>
+
+        <Button fx:id="logoutButton" layoutX="500.0" layoutY="535.0" mnemonicParsing="false" onAction="#logoutButtonOnClick" prefWidth="120.0" text="Logout"/>
+
+    </children>
+</AnchorPane>

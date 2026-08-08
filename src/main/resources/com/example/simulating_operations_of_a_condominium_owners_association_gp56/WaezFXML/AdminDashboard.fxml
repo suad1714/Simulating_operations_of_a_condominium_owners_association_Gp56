@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<?import javafx.scene.text.Font?>
+<AnchorPane prefHeight="660.0" prefWidth="760.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.simulating_operations_of_a_condominium_owners_association_gp56.suad.AdminDashboardController">
+    <children>
+
+        <Label alignment="CENTER" layoutX="0.0" layoutY="0.0" prefHeight="40.0" prefWidth="760.0" style="-fx-background-color: gold;" text="Condominium Owners Association">
+            <font>
+                <Font name="System Bold" size="18.0"/>
+            </font>
+        </Label>
+
+        <Label alignment="CENTER" layoutX="180.0" layoutY="70.0" prefHeight="35.0" prefWidth="400.0" text="System Administrator Dashboard">
+            <font>
+                <Font size="20.0"/>
+            </font>
+        </Label>
+
+        <Button fx:id="viewUserAccountsButton" layoutX="240.0" layoutY="150.0" mnemonicParsing="false" onAction="#viewUserAccountsButtonOnClick" prefHeight="35.0" prefWidth="280.0" text="View User Accounts"/>
+
+        <Button fx:id="addUserButton" layoutX="240.0" layoutY="195.0" mnemonicParsing="false" onAction="#addUserButtonOnClick" prefHeight="35.0" prefWidth="280.0" text="Add User Account"/>
+
+        <Button fx:id="editUserButton" layoutX="240.0" layoutY="240.0" mnemonicParsing="false" onAction="#editUserButtonOnClick" prefHeight="35.0" prefWidth="280.0" text="Edit User Account"/>
+
+        <Button fx:id="deactivateUserButton" layoutX="240.0" layoutY="285.0" mnemonicParsing="false" onAction="#deactivateUserButtonOnClick" prefHeight="35.0" prefWidth="280.0" text="Deactivate User Account"/>
+
+        <Button fx:id="resetPasswordButton" layoutX="240.0" layoutY="330.0" mnemonicParsing="false" onAction="#resetPasswordButtonOnClick" prefHeight="35.0" prefWidth="280.0" text="Reset User Password"/>
+
+        <Button fx:id="viewSystemLogsButton" layoutX="240.0" layoutY="375.0" mnemonicParsing="false" onAction="#viewSystemLogsButtonOnClick" prefHeight="35.0" prefWidth="280.0" text="View System Logs"/>
+
+        <Button fx:id="logoutButton" layoutX="315.0" layoutY="470.0" mnemonicParsing="false" onAction="#logoutButtonOnClick" prefHeight="35.0" prefWidth="130.0" text="Logout"/>
+
+    </children>
+</AnchorPane>

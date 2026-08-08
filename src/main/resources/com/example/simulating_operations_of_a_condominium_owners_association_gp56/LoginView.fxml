@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<?import javafx.scene.text.Font?>
+<AnchorPane prefHeight="500.0" prefWidth="700.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.simulating_operations_of_a_condominium_owners_association_gp56.LoginViewController" style="-fx-background-color: #F4F8FB;">
+
+    <children>
+
+        <Label layoutX="95.0" layoutY="45.0" text="Condominium Management System">
+            <font>
+                <Font name="System Bold" size="24.0"/>
+            </font>
+        </Label>
+
+        <Label layoutX="245.0" layoutY="80.0" text="User Login">
+            <font>
+                <Font name="System Bold" size="18.0"/>
+            </font>
+        </Label>
+
+        <Label layoutX="155.0" layoutY="160.0" text="User ID"/>
+        <TextField fx:id="IDTextField" layoutX="295.0" layoutY="155.0" prefHeight="30.0" prefWidth="220.0" promptText="Enter User ID"/>
+
+        <Label layoutX="155.0" layoutY="210.0" text="Password"/>
+        <PasswordField fx:id="passwordPasswordField" layoutX="295.0" layoutY="205.0" prefHeight="30.0" prefWidth="220.0" promptText="Enter Password"/>
+
+        <Label layoutX="155.0" layoutY="260.0" text="User Type"/>
+        <ComboBox fx:id="userTypeComboBox" layoutX="295.0" layoutY="255.0" prefHeight="30.0" prefWidth="220.0" promptText="Select User Type"/>
+
+        <Button fx:id="loginButton" layoutX="230.0" layoutY="340.0" mnemonicParsing="false" onAction="#loginButtonOnAction" prefHeight="35.0" prefWidth="100.0" style="-fx-background-color:#2E86DE; -fx-text-fill:white; -fx-font-weight:bold;" text="Login"/>
+
+        <Button fx:id="clearButton" layoutX="365.0" layoutY="340.0" mnemonicParsing="false" onAction="#clearButtonOnAction" prefHeight="35.0" prefWidth="100.0" style="-fx-background-color:#E5E7E9; -fx-font-weight:bold;" text="Clear"/>
+
+        <Label fx:id="statusLabel" layoutX="220.0" layoutY="395.0" prefWidth="260.0" style="-fx-text-fill:red;" textAlignment="CENTER"/>
+
+    </children>
+
+</AnchorPane>
